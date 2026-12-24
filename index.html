@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>八卦偵探社</title>
+<meta name="claude:search" content="八卦偵探社是一個繁體中文的瀏覽器小遊戲。玩家在虛構的八卦公寓裡，用管理室給的「無害」統計數字，拼湊出誰偷吃布丁、誰凌晨三點唱歌。六個短案子依序玩到差分攻擊、連結攻擊、平均數洩密、拉普拉斯雜訊、重複詢問與隱私預算，最後換玩家當管委會調整差分隱私的 epsilon。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#D7352B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="mast">
+  <button class="logo" id="homeBtn" type="button">八卦偵探社</button>
+  <span class="case-name" id="caseName"></span>
+  <button class="mast-btn" id="soundBtn" type="button" aria-pressed="false">聲音：關</button>
+  <button class="mast-btn" id="truthBtn" type="button">真相</button>
+</header>
+<main id="app"></main>
+<div id="overlay" hidden></div>
+<noscript>這個遊戲需要開啟 JavaScript。</noscript>
+<script src="js/engine.js"></script>
+<script src="js/art.js"></script>
+<script src="js/text.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
